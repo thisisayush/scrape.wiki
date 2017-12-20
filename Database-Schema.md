@@ -1,6 +1,6 @@
 The database uses the following schema:
 
-Table Name: ```site_table```
+## ```site_table```
 
 |   Column    |       Type        |                   Additional Details                        
 |:------------:|:-----------------:|:-------------------------------------------------------
@@ -9,7 +9,7 @@ Table Name: ```site_table```
 | site_url    | character varying | not null 
 | spider_name | character varying | not null UNIQUE
 
-Table Name: ```log_table```
+## ```log_table```
 
 |    Column      |           Type           |                  Additional Details                        
 |:--------------:|:------------------------:|:-------------------------------------------------------
@@ -25,7 +25,7 @@ Table Name: ```log_table```
 |job_id          | character varying        | default 0
 
 
-Table Name: ```item_table```
+## ```item_table```
 
    Column    |           Type           |                        Modifiers                        
 -------------|--------------------------|---------------------------------------------------------
