@@ -21,7 +21,7 @@ Defaults:
 Creates a new connection if ```connection``` is None, uses existing connection provided by ```connection``` otherwise.
 
 ### DatabaseManager.connect()
-Method Connects to Database and initializes it using [```DatabaseManager.initialize()```](https://github.com/thisisayush/scrape/wiki/_new#databasemanagerinitialize) method.
+Method Connects to Database and initializes it using [```DatabaseManager.initialize()```](https://github.com/thisisayush/scrape/wiki/DatabaseManager()-Class-(scrapeNews.db)#databasemanagerinitialize) method.
 
 **Returns:** ```cursor``` object
 
